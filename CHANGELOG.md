@@ -12,4 +12,4 @@ First public release.
 - Refunds.
 - No required dependencies.
 
-[0.1.0]: https://github.com/acindyan-anpay/python/releases/tag/v0.1.0
+[0.1.0]: https://github.com/acindyan-anpay/anpay-python/releases/tag/v0.1.0

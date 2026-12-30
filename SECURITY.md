@@ -5,7 +5,7 @@
 Please do **not** open a public issue for a security problem.
 
 Report it privately on GitHub: open the **Security** tab of
-[acindyan-anpay/python](https://github.com/acindyan-anpay/python/security) and choose **Report a vulnerability**.
+[acindyan-anpay/anpay-python](https://github.com/acindyan-anpay/anpay-python/security) and choose **Report a vulnerability**.
 Include what you found, how to reproduce it and which version you used. You will get a reply within
 5 working days, and a fix is released before the details are made public.
 
