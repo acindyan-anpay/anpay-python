@@ -8,13 +8,18 @@ version = "0.1.0"
 description = "anpay from Python servers: create checkouts, confirm returns, verify webhooks (Django and FastAPI helpers), refunds. Secret keys: server side only."
 readme = "README.md"
 requires-python = ">=3.9"
-license = "LicenseRef-Proprietary"
+license = "MIT"
+license-files = ["LICENSE"]
 dependencies = []
 classifiers = [
-    "Private :: Do Not Upload",
+    "Private :: Do Not Upload",  # remove when publishing to PyPI (check the name is free first)
     "Programming Language :: Python :: 3",
     "Typing :: Typed",
 ]
+
+[project.urls]
+Homepage = "https://github.com/acindyan/anpay-python"
+Issues = "https://github.com/acindyan/anpay-python/issues"
 
 [project.optional-dependencies]
 django = ["django>=4.2"]

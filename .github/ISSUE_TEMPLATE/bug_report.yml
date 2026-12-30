@@ -1,0 +1,42 @@
+name: Bug report
+description: Something in anpay for Python does not work as documented.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Do not paste secret keys (sk_live_…, sk_test_…), webhook secrets (whsec_…), .env files or customer details.**
+        Replace them with `xxx`. Security problems: use *Report a vulnerability* in the Security tab instead.
+        Questions about your anpay account, payments or payouts: contact your anpay provider's support, not GitHub.
+  - type: input
+    id: version
+    attributes:
+      label: Package version
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Python version
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps or code to reproduce
+      render: text
+  - type: checkboxes
+    id: secrets
+    attributes:
+      label: Check
+      options:
+        - label: I removed all keys, secrets and customer details from this report.
+          required: true
