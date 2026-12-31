@@ -2,10 +2,8 @@
 
 The Python SDK for anpay, for your server. It works like the PHP and Node SDKs. It needs Python 3.9 or later and has no dependencies. Type hints are included.
 
-It is not on PyPI yet, so install it from this folder:
-
 ```bash
-pip install ./sdks/python
+pip install anpay
 ```
 
 ## Take a payment
@@ -144,5 +142,4 @@ Network errors, 5xx and 429 responses are retried twice with back-off. POST retr
 
 ## Tests
 
-- `python -m unittest discover -s tests` runs the unit tests (no server needed). The Django and FastAPI tests are skipped when those (and `httpx`) are not installed.
-- `php artisan test --filter=PythonSdkContractTest`, run from the anpay app, runs this SDK against the real API.
+`python -m unittest discover -s tests` runs the unit tests (no server needed). The Django and FastAPI tests are skipped when those (and `httpx`) are not installed.
